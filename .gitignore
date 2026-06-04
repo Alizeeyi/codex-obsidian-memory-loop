@@ -1,0 +1,38 @@
+.DS_Store
+
+# Environment and secrets
+.env
+.env.*
+*.key
+*.pem
+*.token
+*.secret
+*.credentials
+
+# Private and raw data
+/private/
+/real_vault/
+/client_data/
+/crm_exports/
+/screenshots_raw/
+/recordings_raw/
+/media_raw/
+/local_paths/
+/unpublished_strategy/
+/account_exports/
+/customer_data/
+/private_messages/
+
+# Local editor and system files
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# Build or cache folders
+.cache/
+dist/
+build/
+node_modules/
+__pycache__/
+
